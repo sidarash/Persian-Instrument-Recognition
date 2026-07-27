@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# VS Code
+.vscode/
+
+# Model files
+*.keras
+*.h5
+
+# NumPy arrays
+*.npy
+
+# Audio files
+*.wav
+*.mp3
+
+# Dataset folders
+raw_audio/
+dataset/
+
+# Operating system files
+Thumbs.db
+.DS_Store
