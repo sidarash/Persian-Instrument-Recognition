@@ -1,30 +1,22 @@
-# Python cache
+# Python
 __pycache__/
 *.py[cod]
 
-# Virtual environments
-.venv/
+# Virtual Environment
 venv/
-env/
+.venv/
 
-# VS Code
-.vscode/
-
-# Model files
+# Model
+best_model.keras
 *.keras
 *.h5
 
-# NumPy arrays
-*.npy
-
-# Audio files
-*.wav
-*.mp3
-
-# Dataset folders
+# Dataset
 raw_audio/
-dataset/
+mixed_dataset/
 
-# Operating system files
-Thumbs.db
-.DS_Store
+# Test & Debug
+check_mixes.py
+inspect_audio.py
+test.py
+test_setup.py
