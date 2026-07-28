@@ -1,0 +1,46 @@
+# Test Results
+
+## Dataset
+
+PCMIR (Persian Classical Music Instrument Recognition)
+
+## Model
+
+Multi-label CNN architecture inspired by:
+
+Blaszke & Kostek (Sensors, 2022)
+
+---
+
+## Performance
+
+| Instrument | Precision | Recall | F1-score | AUC |
+|------------|----------:|-------:|---------:|----:|
+| Tar | 0.752 | 0.833 | 0.790 | 0.861 |
+| Santur | 0.824 | 0.737 | 0.778 | 0.900 |
+| Ney | 0.799 | 0.885 | 0.840 | 0.914 |
+| Setar | 0.873 | 0.670 | 0.758 | 0.908 |
+| Kamancheh | 0.825 | 0.744 | 0.783 | 0.888 |
+| Ud | 0.925 | 0.867 | 0.895 | 0.967 |
+
+---
+
+## Average
+
+Precision : 0.833
+
+Recall : 0.789
+
+F1-score : 0.807
+
+AUC : 0.906
+
+---
+
+## Training
+
+Best validation AUC: 0.90
+
+Best epoch: 5
+
+Training stopped by EarlyStopping at epoch 15.
