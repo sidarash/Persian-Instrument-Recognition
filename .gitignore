@@ -1,22 +1,23 @@
-# Python
-__pycache__/
-*.py[cod]
-
-# Virtual Environment
-venv/
-.venv/
-
-# Model
-best_model.keras
-*.keras
-*.h5
-
-# Dataset
-raw_audio/
-mixed_dataset/
-
-# Test & Debug
-check_mixes.py
-inspect_audio.py
-test.py
+# Python 
+__pycache__/ 
+*.py[cod] 
+ 
+# Virtual Environment 
+venv/ 
+.venv/ 
+ 
+# Model 
+best_model.keras 
+*.keras 
+*.h5 
+ 
+# Dataset 
+raw_audio/ 
+mixed_dataset/ 
+ 
+# Test & Debug 
+check_mixes.py 
+inspect_audio.py 
+test.py 
 test_setup.py
+bot.py
